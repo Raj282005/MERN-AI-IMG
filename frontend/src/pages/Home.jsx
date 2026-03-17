@@ -1,4 +1,5 @@
 import { Description } from "../components/Description";
+import { Footer } from "../components/Footer";
 import { GenerateBtn } from "../components/GenerateBtn";
 import { Header } from "../components/Header";
 import { Steps } from "../components/Steps";

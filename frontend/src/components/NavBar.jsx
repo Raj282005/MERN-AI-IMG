@@ -1,6 +1,6 @@
 import { useContext, useState } from "react";
 import { assets } from "../assets/assets";
-import { Link, Links, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { AppContext } from "../context/AppContext";
 export const NavBar = () => {
   const { user, navigate } = useContext(AppContext);

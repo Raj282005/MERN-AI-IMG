@@ -3,7 +3,7 @@ import { assets, testimonialsData } from "../assets/assets";
 export const Testimonials = () => {
   return (
     <div
-      className="flex flex-col items-center
+      className="flex  items-center
       justify-center my-20 py-12"
     >
       <h1 className="text-3xl sm:text-4xl font-semibold mb-2">
